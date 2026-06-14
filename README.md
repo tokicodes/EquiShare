@@ -1,0 +1,2 @@
+# EquiShare
+Technopreneur web project
