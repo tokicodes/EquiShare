@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#F97316"/>
+  <meta name="description" content="LINKCAD - Connect students, PWDs, and senior citizens with real opportunities."/>
+  <title>EquiShare - Skills to Services</title>
+  <link rel="manifest" href="manifest.json"/>
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="screen-landing" class="screen active">
+  <header class="top-bar">
+    <div class="logo">Equi<span>Share</span></div>
+    <div class="top-actions">
+      <button class="btn-ghost" onclick="showScreen('screen-login')">Log In</button>
+      <button class="btn-primary small" onclick="showScreen('screen-register-choice')">Sign Up</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Students · PWDs · Seniors</p>
+      <h1>Your Skills<br><span class="accent">Matter Here.</span></h1>
+      <p class="hero-sub">Connect with real opportunities in your community — whether you're offering talent or finding help.</p>
+      <div class="hero-btns">
+        <button class="btn-primary large" onclick="showScreen('screen-register-choice')">Find a Job</button>
+        <button class="btn-outline large" onclick="showScreen('screen-register-choice')">Hire Talent</button>
+      </div>
+    </div>
+    <div class="skill-cloud" aria-hidden="true">
+      <span class="tag t1">Tutoring</span>
+      <span class="tag t2">Graphic Design</span>
+      <span class="tag t3">Encoding</span>
+      <span class="tag t4">Programming</span>
+      <span class="tag t5">Video Editing</span>
+      <span class="tag t6">Foreign Language</span>
+      <span class="tag t7">Tech Support</span>
+      <span class="tag t8">Handicrafts</span>
+    </div>
+  </section>
+
+  <section class="impact-strip">
+    <div class="impact-item"><strong>0</strong><span>Skills Listed</span></div>
+    <div class="impact-item"><strong>0</strong><span>Matches Made</span></div>
+    <div class="impact-item"><strong>0 Sectors</strong><span>Served</span></div>
+  </section>
+
+  <section class="features-section">
+    <h2>Built for Community</h2>
+    <div class="feature-cards">
+      <div class="feature-card">
+        <div class="feat-icon"></div>
+        <h3>Students</h3>
+        <p>Earn while you learn. Put your skills to work for real clients near you.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon"></div>
+        <h3>PWDs</h3>
+        <p>Find flexible, accessible work that fits your abilities and schedule.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon"></div>
+        <h3>Senior Citizens</h3>
+        <p>Your experience is valuable. Share your expertise and keep earning.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stories-section">
+    <h2>Success Stories</h2>
+    <div class="stories">
+      <div class="story-card">
+        <div class="story-avatar">AC</div>
+        <div class="story-text">
+          <strong>Antonia Cabial</strong>
+          <span class="story-tag student">Student</span>
+          <p>"I landed my first graphic design project within a week. EquiShare made it so easy!"</p>
+        </div>
+      </div>
+      <div class="story-card">
+        <div class="story-avatar">RB</div>
+        <div class="story-text">
+          <strong>Ruben Baniel</strong>
+          <span class="story-tag senior">Senior</span>
+          <p>"My 30 years of business experience finally found a new audience through EquiShare."</p>
+        </div>
+      </div>
+      <div class="story-card">
+        <div class="story-avatar">JD</div>
+        <div class="story-text">
+          <strong>Jay Jay Adan</strong>
+          <span class="story-tag pwd">PWD</span>
+          <p>"Remote encoding work — flexible hours, great pay. This platform changed my life."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2025 EquiLabs Corp. · Empowering Communities Through Skills</p>
+  </footer>
+</div>
+
+<div id="screen-register-choice" class="screen">
+  <div class="page-header">
+    <button class="back-btn" onclick="showScreen('screen-landing')">← Back</button>
+    <h2>What brings you here?</h2>
+  </div>
+  <div class="choice-cards">
+    <div class="choice-card" onclick="showScreen('screen-register-jobseeker')">
+      <div class="choice-icon"></div>
+      <h3>Looking for a Job</h3>
+      <p>Offer your skills and connect with clients who need your talent.</p>
+      <span class="choice-arrow">→</span>
+    </div>
+    <div class="choice-card" onclick="showScreen('screen-register-service')">
+      <div class="choice-icon"></div>
+      <h3>Looking for a Service</h3>
+      <p>Find skilled individuals from your community to help you today.</p>
+      <span class="choice-arrow">→</span>
+    </div>
+  </div>
+</div>
+
+<div id="screen-register-jobseeker" class="screen">
+  <div class="page-header">
+    <button class="back-btn" onclick="showScreen('screen-register-choice')">← Back</button>
+    <h2>Create Your Profile</h2>
+    <p class="page-sub">Tell us about you so we can find the right match.</p>
+  </div>
+  <div class="form-container">
+    <div class="form-group">
+      <label>I am a...</label>
+      <div class="radio-group">
+        <label class="radio-card"><input type="radio" name="category" value="student" /> <span> Student</span></label>
+        <label class="radio-card"><input type="radio" name="category" value="pwd" /> <span> PWD</span></label>
+        <label class="radio-card"><input type="radio" name="category" value="senior" /> <span> Senior Citizen</span></label>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Skills Offered</label>
+      <input type="text" placeholder="e.g. Graphic Design, Tutoring" class="input-field" />
+      <div class="skill-suggestions">
+        <span class="skill-pill" onclick="addSkill(this)">Tutoring</span>
+        <span class="skill-pill" onclick="addSkill(this)">Graphic Design</span>
+        <span class="skill-pill" onclick="addSkill(this)">Video Editing</span>
+        <span class="skill-pill" onclick="addSkill(this)">Data Entry</span>
+        <span class="skill-pill" onclick="addSkill(this)">Encoding</span>
+        <span class="skill-pill" onclick="addSkill(this)">Foreign Language</span>
+        <span class="skill-pill" onclick="addSkill(this)">Programming</span>
+        <span class="skill-pill" onclick="addSkill(this)">Tech Support</span>
+        <span class="skill-pill" onclick="addSkill(this)">Handicrafts</span>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Location</label>
+      <select class="input-field"><option>Select Province</option><option>Abra</option> <option>Agusan del Norte</option> <option>Agusan del Sur</option> <option>Aklan</option> <option>Albay</option> <option>Antique</option> <option>Apayao</option> <option>Aurora</option> <option>Basilan</option> <option>Bataan</option> <option>Batanes</option> <option>Batangas</option> <option>Benguet</option> <option>Biliran</option> <option>Bohol</option> <option>Bukidnon</option> <option>Bulacan</option> <option>Cagayan</option> <option>Camarines Norte</option> <option>Camarines Sur</option> <option>Camiguin</option> <option>Capiz</option> <option>Catanduanes</option> <option>Cavite</option> <option>Cebu</option> <option>Cotabato</option> <option>Davao de Oro (Compostela Valley)</option> <option>Davao del Norte</option> <option>Davao del Sur</option> <option>Davao Occidental</option> <option>Davao Oriental</option> <option>Dinagat Islands</option> <option>Eastern Samar</option> <option>Guimaras</option> <option>Ifugao</option> <option>Ilocos Norte</option> <option>Ilocos Sur</option> <option>Iloilo</option> <option>Isabela</option> <option>Kalinga</option> <option>La Union</option> <option>Laguna</option> <option>Lanao del Norte</option> <option>Lanao del Sur</option> <option>Leyte</option> <option>Maguindanao del Norte</option> <option>Maguindanao del Sur</option> <option>Marinduque</option> <option>Masbate</option><option>Metro Manila</option><option>Misamis Occidental</option> <option>Misamis Oriental</option> <option>Mountain Province</option> <option>Negros Occidental</option> <option>Negros Oriental</option> <option>Northern Samar</option> <option>Nueva Ecija</option> <option>Nueva Vizcaya</option> <option>Occidental Mindoro</option> <option>Oriental Mindoro</option> <option>Palawan</option> <option>Pampanga</option><option>Pangasinan</option><option>Quezon</option><option>Quirino</option><option>Rizal</option><option>Romblon</option><option>Samar</option><option>Sarangani</option><option>Siquijor</option><option>Sorsogon</option><option>South Cotabato</option><option>Southern Leyte</option><option>Sultan Kudarat</option><option>Sulu</option><option>Surigao del Norte</option><option>Surigao del Sur</option><option>Tarlac</option><option>Tawi-Tawi</option><option>Zambales</option><option>Zamboanga del Norte</option><option>Zamboanga del Sur</option><option>Zamboanga Sibugay</option></select>
+      <select class="input-field mt-8"><option>Select City / Municipality</option><option>Quezon City</option><option>Makati</option><option>Taguig</option></select>
+      <input type="text" placeholder="Barangay" class="input-field mt-8" />
+    </div>
+    <div class="form-group">
+      <label>Availability</label>
+      <div class="toggle-group">
+        <button class="toggle-btn active">Full-Time</button>
+        <button class="toggle-btn">Part-Time</button>
+        <button class="toggle-btn">Freelance</button>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Contact Info</label>
+      <input type="text" placeholder="Phone or Email" class="input-field" />
+    </div>
+    <button class="btn-primary full" onclick="showScreen('screen-create-account')">Continue →</button>
+  </div>
+</div>
+
+<div id="screen-register-service" class="screen">
+  <div class="page-header">
+    <button class="back-btn" onclick="showScreen('screen-register-choice')">← Back</button>
+    <h2>What do you need?</h2>
+    <p class="page-sub">Help us find the right person for your project.</p>
+  </div>
+  <div class="form-container">
+    <div class="form-group">
+      <label>Name or Organization</label>
+      <input type="text" placeholder="e.g. ABC School, Juan Dela Cruz" class="input-field" />
+    </div>
+    <div class="form-group">
+      <label>Location</label>
+      <select class="input-field"><option>Select Province</option><option>Abra</option> <option>Agusan del Norte</option> <option>Agusan del Sur</option> <option>Aklan</option> <option>Albay</option> <option>Antique</option> <option>Apayao</option> <option>Aurora</option> <option>Basilan</option> <option>Bataan</option> <option>Batanes</option> <option>Batangas</option> <option>Benguet</option> <option>Biliran</option> <option>Bohol</option> <option>Bukidnon</option> <option>Bulacan</option> <option>Cagayan</option> <option>Camarines Norte</option> <option>Camarines Sur</option> <option>Camiguin</option> <option>Capiz</option> <option>Catanduanes</option> <option>Cavite</option> <option>Cebu</option> <option>Cotabato</option> <option>Davao de Oro (Compostela Valley)</option> <option>Davao del Norte</option> <option>Davao del Sur</option> <option>Davao Occidental</option> <option>Davao Oriental</option> <option>Dinagat Islands</option> <option>Eastern Samar</option> <option>Guimaras</option> <option>Ifugao</option> <option>Ilocos Norte</option> <option>Ilocos Sur</option> <option>Iloilo</option> <option>Isabela</option> <option>Kalinga</option> <option>La Union</option> <option>Laguna</option> <option>Lanao del Norte</option> <option>Lanao del Sur</option> <option>Leyte</option> <option>Maguindanao del Norte</option> <option>Maguindanao del Sur</option> <option>Marinduque</option> <option>Masbate</option><option>Metro Manila</option><option>Misamis Occidental</option> <option>Misamis Oriental</option> <option>Mountain Province</option> <option>Negros Occidental</option> <option>Negros Oriental</option> <option>Northern Samar</option> <option>Nueva Ecija</option> <option>Nueva Vizcaya</option> <option>Occidental Mindoro</option> <option>Oriental Mindoro</option> <option>Palawan</option> <option>Pampanga</option> <option>Pangasinan</option> <option>Quezon</option> <option>Quirino</option> <option>Rizal</option> <option>Romblon</option> <option>Samar</option> <option>Sarangani</option> <option>Siquijor</option> <option>Sorsogon</option> <option>South Cotabato</option> <option>Southern Leyte</option> <option>Sultan Kudarat</option> <option>Sulu</option> <option>Surigao del Norte</option> <option>Surigao del Sur</option> <option>Tarlac</option> <option>Tawi-Tawi</option> <option>Zambales</option> <option>Zamboanga del Norte</option> <option>Zamboanga del Sur</option> <option>Zamboanga Sibugay</option></select>
+      <select class="input-field mt-8"><option>Select City / Municipality</option><option>Quezon City</option><option>Makati</option></select>
+      <input type="text" placeholder="Barangay" class="input-field mt-8" />
+    </div>
+    <div class="form-group">
+      <label>Service Needed</label>
+      <input type="text" placeholder="e.g. Tutor, Graphic Designer" class="input-field" />
+      <div class="skill-suggestions">
+        <span class="skill-pill" onclick="addSkill(this)">Tutor Needed</span>
+        <span class="skill-pill" onclick="addSkill(this)">Graphic Designer</span>
+        <span class="skill-pill" onclick="addSkill(this)">Web Developer</span>
+        <span class="skill-pill" onclick="addSkill(this)">Virtual Assistant</span>
+        <span class="skill-pill" onclick="addSkill(this)">Consultant</span>
+        <span class="skill-pill" onclick="addSkill(this)">Home Assistant</span>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Budget Range</label>
+      <input type="text" placeholder="e.g. ₱500/day or ₱3,000 fixed" class="input-field" />
+    </div>
+    <div class="form-group">
+      <label>Project Description</label>
+      <textarea placeholder="Describe what you need..." class="input-field textarea"></textarea>
+    </div>
+    <button class="btn-primary full" onclick="showScreen('screen-create-account')">Continue →</button>
+  </div>
+</div>
+
+<div id="screen-create-account" class="screen">
+  <div class="page-header">
+    <button class="back-btn" onclick="history.go(-1)">← Back</button>
+    <h2>Create Your Account</h2>
+    <p class="page-sub">Almost there — just a few more details.</p>
+  </div>
+  <div class="form-container">
+    <div class="form-group">
+      <label>Email Address</label>
+      <input type="email" placeholder="you@email.com" class="input-field" />
+    </div>
+    <div class="form-group">
+      <label>Password</label>
+      <input type="password" placeholder="Create a strong password" class="input-field" />
+    </div>
+    <div class="form-group">
+      <label>Confirm Password</label>
+      <input type="password" placeholder="Repeat your password" class="input-field" />
+    </div>
+    <button class="btn-primary full" onclick="showScreen('screen-job-feed')">Create Account</button>
+    <div class="divider"><span>or</span></div>
+    <button class="btn-social google">Continue with Google</button>
+    <button class="btn-social facebook">Continue with Facebook</button>
+  </div>
+</div>
+
+<div id="screen-login" class="screen">
+  <div class="page-header">
+    <button class="back-btn" onclick="showScreen('screen-landing')">← Back</button>
+    <h2>Welcome Back</h2>
+    <p class="page-sub">Log in to your EquiShare account.</p>
+  </div>
+  <div class="form-container">
+    <div class="form-group">
+      <label>Email Address</label>
+      <input type="email" placeholder="you@email.com" class="input-field" />
+    </div>
+    <div class="form-group">
+      <label>Password</label>
+      <input type="password" placeholder="Your password" class="input-field" />
+    </div>
+    <button class="btn-primary full" onclick="showScreen('screen-job-feed')">Log In</button>
+    <div class="divider"><span>or</span></div>
+    <button class="btn-social google">Continue with Google</button>
+    <button class="btn-social facebook">Continue with Facebook</button>
+    <p class="form-footer">No account? <a onclick="showScreen('screen-register-choice')">Sign up free →</a></p>
+  </div>
+</div>
+
+<div id="screen-job-feed" class="screen app-screen">
+  <div class="app-header">
+    <div class="app-logo">Equi<span>Share</span></div>
+    <div class="app-header-right">
+      <button class="icon-btn notif-btn" onclick="showScreen('screen-notifications')"> <span class="badge">3</span></button>
+      <button class="icon-btn" onclick="showScreen('screen-profile')"></button>
+    </div>
+  </div>
+
+  <div class="feed-header">
+    <h2>Recommended Jobs</h2>
+    <div class="search-bar">
+      <span></span>
+      <input type="text" placeholder="Search jobs, skills..." />
+    </div>
+    <div class="filter-chips">
+      <button class="chip active">All</button>
+      <button class="chip">Near Me</button>
+      <button class="chip">Online</button>
+      <button class="chip">Saved</button>
+    </div>
+  </div>
+
+  <div class="feed-list">
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-company-icon">QC</div>
+        <div class="job-info">
+          <h3>Tutor Needed</h3>
+          <p class="job-org">Quezon City Family</p>
+        </div>
+        <button class="save-btn"></button>
+      </div>
+      <div class="job-tags">
+        <span class="jtag location"> Quezon City</span>
+        <span class="jtag type">Part-Time</span>
+        <span class="jtag skill">Tutoring</span>
+      </div>
+      <div class="job-footer">
+        <span class="job-pay">₱500 / day</span>
+        <button class="btn-primary small" onclick="showScreen('screen-messages')">Apply Now</button>
+      </div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-company-icon" style="background:#7C3AED">GD</div>
+        <div class="job-info">
+          <h3>Graphic Design Project</h3>
+          <p class="job-org">StartUp Manila</p>
+        </div>
+        <button class="save-btn"></button>
+      </div>
+      <div class="job-tags">
+        <span class="jtag location"> Online</span>
+        <span class="jtag type">Freelance</span>
+        <span class="jtag skill">Design</span>
+      </div>
+      <div class="job-footer">
+        <span class="job-pay">₱3,000 fixed</span>
+        <button class="btn-primary small" onclick="showScreen('screen-messages')">Apply Now</button>
+      </div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-company-icon" style="background:#059669">DA</div>
+        <div class="job-info">
+          <h3>Data Encoding Assistant</h3>
+          <p class="job-org">Gov't Office, Pasig</p>
+        </div>
+        <button class="save-btn"></button>
+      </div>
+      <div class="job-tags">
+        <span class="jtag location"> Pasig City</span>
+        <span class="jtag type">Full-Time</span>
+        <span class="jtag skill">Encoding</span>
+      </div>
+      <div class="job-footer">
+        <span class="job-pay">₱700 / day</span>
+        <button class="btn-primary small" onclick="showScreen('screen-messages')">Apply Now</button>
+      </div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-company-icon" style="background:#DC2626">VE</div>
+        <div class="job-info">
+          <h3>Video Editor Needed</h3>
+          <p class="job-org">Content Creator PH</p>
+        </div>
+        <button class="save-btn"></button>
+      </div>
+      <div class="job-tags">
+        <span class="jtag location"> Online</span>
+        <span class="jtag type">Freelance</span>
+        <span class="jtag skill">Video Editing</span>
+      </div>
+      <div class="job-footer">
+        <span class="job-pay">₱2,500 / project</span>
+        <button class="btn-primary small" onclick="showScreen('screen-messages')">Apply Now</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="bottom-nav">
+    <button class="nav-item active" onclick="showScreen('screen-job-feed')"><span></span><small>Home</small></button>
+    <button class="nav-item" onclick="showScreen('screen-service-feed')"><span></span><small>Explore</small></button>
+    <button class="nav-item" onclick="showScreen('screen-messages')"><span></span><small>Messages</small></button>
+    <button class="nav-item" onclick="showScreen('screen-notifications')"><span></span><small>Alerts</small></button>
+    <button class="nav-item" onclick="showScreen('screen-profile')"><span></span><small>Profile</small></button>
+  </nav>
+</div>
+
+<div id="screen-service-feed" class="screen app-screen">
+  <div class="app-header">
+    <div class="app-logo">Equi<span>Labs</span></div>
+    <div class="app-header-right">
+      <button class="icon-btn notif-btn" onclick="showScreen('screen-notifications')"></button>
+      <button class="icon-btn" onclick="showScreen('screen-profile')"></button>
+    </div>
+  </div>
+
+  <div class="feed-header">
+    <h2>Find Talent</h2>
+    <div class="search-bar">
+      <span></span>
+      <input type="text" placeholder="Search by skill, name..." />
+    </div>
+    <div class="filter-chips">
+      <button class="chip active">All</button>
+      <button class="chip">Students</button>
+      <button class="chip">PWDs</button>
+      <button class="chip">Seniors</button>
+    </div>
+  </div>
+
+  <div class="feed-list">
+    <div class="provider-card">
+      <div class="provider-avatar" style="background:#F97316">MS</div>
+      <div class="provider-info">
+        <div class="provider-top">
+          <div>
+            <h3>Maria Santos</h3>
+            <span class="story-tag student">Student</span>
+          </div>
+          <div class="provider-rating">⭐ 4.9</div>
+        </div>
+        <p class="provider-skill">Graphic Designer · Video Editor</p>
+        <p class="provider-loc"> Quezon City</p>
+        <div class="provider-footer">
+          <span class="job-pay">₱400/hr</span>
+          <button class="btn-primary small" onclick="showScreen('screen-messages')">Hire</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="provider-card">
+      <div class="provider-avatar" style="background:#1E3A5F">JC</div>
+      <div class="provider-info">
+        <div class="provider-top">
+          <div>
+            <h3>Juan Cruz</h3>
+            <span class="story-tag senior">Senior</span>
+          </div>
+          <div class="provider-rating"> 5.0</div>
+        </div>
+        <p class="provider-skill">Business Consultant · Advisor</p>
+        <p class="provider-loc"> Makati City</p>
+        <div class="provider-footer">
+          <span class="job-pay">₱1,200/hr</span>
+          <button class="btn-primary small" onclick="showScreen('screen-messages')">Hire</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="provider-card">
+      <div class="provider-avatar" style="background:#7C3AED">AL</div>
+      <div class="provider-info">
+        <div class="provider-top">
+          <div>
+            <h3>Ana Lim</h3>
+            <span class="story-tag pwd">PWD</span>
+          </div>
+          <div class="provider-rating"> 4.8</div>
+        </div>
+        <p class="provider-skill">Data Encoder · Translator</p>
+        <p class="provider-loc"> Online · Pasig</p>
+        <div class="provider-footer">
+          <span class="job-pay">₱350/hr</span>
+          <button class="btn-primary small" onclick="showScreen('screen-messages')">Hire</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="bottom-nav">
+    <button class="nav-item" onclick="showScreen('screen-job-feed')"><span></span><small>Home</small></button>
+    <button class="nav-item active" onclick="showScreen('screen-service-feed')"><span></span><small>Explore</small></button>
+    <button class="nav-item" onclick="showScreen('screen-messages')"><span></span><small>Messages</small></button>
+    <button class="nav-item" onclick="showScreen('screen-notifications')"><span></span><small>Alerts</small></button>
+    <button class="nav-item" onclick="showScreen('screen-profile')"><span></span><small>Profile</small></button>
+  </nav>
+</div>
+
+<!-- SCREEN: Messages -->
+<div id="screen-messages" class="screen app-screen">
+  <div class="app-header">
+    <button class="back-btn light" onclick="showScreen('screen-job-feed')">← Back</button>
+    <h2 style="margin:0;font-size:1.1rem">Messages</h2>
+    <div></div>
+  </div>
+  <div class="messages-list">
+    <div class="message-thread" onclick="showScreen('screen-chat')">
+      <div class="msg-avatar" style="background:#F97316">MS</div>
+      <div class="msg-preview">
+        <div class="msg-top"><strong>Antonia Cabial</strong><span class="msg-time">2m ago</span></div>
+        <p>Hi! I'd love to discuss the graphic design project...</p>
+      </div>
+      <span class="unread-dot"></span>
+    </div>
+    <div class="message-thread" onclick="showScreen('screen-chat')">
+      <div class="msg-avatar" style="background:#1E3A5F">JC</div>
+      <div class="msg-preview">
+        <div class="msg-top"><strong>Ruben Baniel</strong><span class="msg-time">1hr ago</span></div>
+        <p>Sure, I can provide a consultation session on Friday...</p>
+      </div>
+    </div>
+    <div class="message-thread" onclick="showScreen('screen-chat')">
+      <div class="msg-avatar" style="background:#059669">DA</div>
+      <div class="msg-preview">
+        <div class="msg-top"><strong>Gov't Office Pasig</strong><span class="msg-time">Yesterday</span></div>
+        <p>Your application has been reviewed. Please confirm availability...</p>
+      </div>
+      <span class="unread-dot"></span>
+    </div>
+  </div>
+  <nav class="bottom-nav">
+    <button class="nav-item" onclick="showScreen('screen-job-feed')"><span></span><small>Home</small></button>
+    <button class="nav-item" onclick="showScreen('screen-service-feed')"><span></span><small>Explore</small></button>
+    <button class="nav-item active" onclick="showScreen('screen-messages')"><span></span><small>Messages</small></button>
+    <button class="nav-item" onclick="showScreen('screen-notifications')"><span></span><small>Alerts</small></button>
+    <button class="nav-item" onclick="showScreen('screen-profile')"><span></span><small>Profile</small></button>
+  </nav>
+</div>
+
+<div id="screen-chat" class="screen app-screen">
+  <div class="app-header chat-header">
+    <button class="back-btn light" onclick="showScreen('screen-messages')">← Back</button>
+    <div class="chat-contact">
+      <div class="chat-avatar" style="background:#F97316">MS</div>
+      <div><strong>Antonia Cabial</strong><small class="online-status">● Online</small></div>
+    </div>
+    <div></div>
+  </div>
+  <div class="chat-body" id="chat-body">
+    <div class="chat-bubble received">Hi! I saw your job post for a graphic designer. I'm interested!</div>
+    <div class="chat-bubble sent">Great! Can you share your portfolio?</div>
+    <div class="chat-bubble received">Sure! Here's my link. I also do video editing if needed.</div>
+    <div class="chat-bubble sent">Perfect. What's your rate per project?</div>
+    <div class="chat-bubble received">₱3,000 per project, or ₱400/hr. Flexible schedule.</div>
+    <div class="chat-time">Today, 2:45 PM</div>
+  </div>
+  <div class="chat-input-bar">
+    <input type="text" id="chat-input" placeholder="Type a message..." class="chat-input" />
+    <button class="send-btn" onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<div id="screen-notifications" class="screen app-screen">
+  <div class="app-header">
+    <button class="back-btn light" onclick="showScreen('screen-job-feed')">← Back</button>
+    <h2 style="margin:0;font-size:1.1rem">Notifications</h2>
+    <div></div>
+  </div>
+  <div class="notif-list">
+    <div class="notif-item unread">
+      <div class="notif-icon"></div>
+      <div class="notif-text">
+        <strong>New Job Match!</strong>
+        <p>A tutoring job near Quezon City matches your profile.</p>
+        <span class="notif-time">Just now</span>
+      </div>
+    </div>
+    <div class="notif-item unread">
+      <div class="notif-icon"></div>
+      <div class="notif-text">
+        <strong>New Message</strong>
+        <p>Antonia Cabial sent you a message about your application.</p>
+        <span class="notif-time">5 minutes ago</span>
+      </div>
+    </div>
+    <div class="notif-item unread">
+      <div class="notif-icon"></div>
+      <div class="notif-text">
+        <strong>Application Update</strong>
+        <p>Gov't Office Pasig reviewed your encoding application.</p>
+        <span class="notif-time">1 hour ago</span>
+      </div>
+    </div>
+    <div class="notif-item">
+      <div class="notif-icon"></div>
+      <div class="notif-text">
+        <strong>You got a review!</strong>
+        <p>StartUp Manila left you a 5-star rating.</p>
+        <span class="notif-time">Yesterday</span>
+      </div>
+    </div>
+    <div class="notif-item">
+      <div class="notif-icon"></div>
+      <div class="notif-text">
+        <strong>New Service Request</strong>
+        <p>A client in Makati is looking for a consultant.</p>
+        <span class="notif-time">2 days ago</span>
+      </div>
+    </div>
+  </div>
+  <nav class="bottom-nav">
+    <button class="nav-item" onclick="showScreen('screen-job-feed')"><span></span><small>Home</small></button>
+    <button class="nav-item" onclick="showScreen('screen-service-feed')"><span></span><small>Explore</small></button>
+    <button class="nav-item" onclick="showScreen('screen-messages')"><span></span><small>Messages</small></button>
+    <button class="nav-item active" onclick="showScreen('screen-notifications')"><span></span><small>Alerts</small></button>
+    <button class="nav-item" onclick="showScreen('screen-profile')"><span></span><small>Profile</small></button>
+  </nav>
+</div>
+
+<div id="screen-profile" class="screen app-screen">
+  <div class="profile-hero">
+    <div class="profile-avatar-large">MS</div>
+    <h2>Jay Jay Adan</h2>
+    <span class="story-tag student">Student</span>
+    <p class="profile-loc"> Quezon City</p>
+  </div>
+  <div class="stats-row">
+    <div class="stat-card"><strong>15</strong><span>Jobs Done</span></div>
+    <div class="stat-card"><strong>5.0 </strong><span>Rating</span></div>
+    <div class="stat-card"><strong>₱12,500</strong><span>Earned</span></div>
+  </div>
+  <div class="profile-section">
+    <h3>Skills</h3>
+    <div class="skill-tags-profile">
+      <span class="skill-tag-p">Graphic Design</span>
+      <span class="skill-tag-p">Video Editing</span>
+      <span class="skill-tag-p">Social Media</span>
+    </div>
+  </div>
+  <div class="profile-section">
+    <h3>Quick Actions</h3>
+    <div class="profile-actions">
+      <button class="profile-action-btn" onclick="showScreen('screen-job-feed')"> Browse Jobs</button>
+      <button class="profile-action-btn" onclick="showScreen('screen-messages')"> Messages <span class="badge-sm">5</span></button>
+      <button class="profile-action-btn"> Saved (8)</button>
+      <button class="profile-action-btn"> Settings</button>
+    </div>
+  </div>
+  <div class="profile-section">
+    <h3>Recent Activity</h3>
+    <div class="activity-list">
+      <div class="activity-item"><span></span><p>Completed graphic design for StartUp Manila</p></div>
+      <div class="activity-item"><span></span><p>Messaged Ruben Baniel about Programming</p></div>
+      <div class="activity-item"><span></span><p>Saved "Video Editor Needed" by Content Creator PH</p></div>
+    </div>
+  </div>
+  <nav class="bottom-nav">
+    <button class="nav-item" onclick="showScreen('screen-job-feed')"><span></span><small>Home</small></button>
+    <button class="nav-item" onclick="showScreen('screen-service-feed')"><span></span><small>Explore</small></button>
+    <button class="nav-item" onclick="showScreen('screen-messages')"><span></span><small>Messages</small></button>
+    <button class="nav-item" onclick="showScreen('screen-notifications')"><span></span><small>Alerts</small></button>
+    <button class="nav-item active" onclick="showScreen('screen-profile')"><span></span><small>Profile</small></button>
+  </nav>
+</div>
+
+<div id="pwa-toast" class="pwa-toast hidden">
+  <div>
+    <strong>Install EquiShare</strong>
+    <p>Add to your home screen for easy access!</p>
+  </div>
+  <button onclick="installPWA()">Install</button>
+  <button class="dismiss" onclick="dismissToast()">✕</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
